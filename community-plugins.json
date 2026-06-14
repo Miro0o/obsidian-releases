@@ -33213,5 +33213,12 @@
     "author": "Raniendu",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Chat with local models using active note and vault context.",
     "repo": "raniendu/OChat"
+  },
+  {
+    "id": "mini-world-map",
+    "name": "Mini World Map",
+    "author": "Miro0o and Codex",
+    "description": "Visualize your vault as a hierarchy-first world map with internal links layered on top.",
+    "repo": "Miro0o/miniWorldMap"
   }
 ]
